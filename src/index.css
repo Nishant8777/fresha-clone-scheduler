@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* Remove FullCalendar default background */
+.fc-theme-standard .fc-scrollgrid {
+  border: none;
+}
+
+.fc-theme-standard td,
+.fc-theme-standard th {
+  border-color: #f1f1f1;
+}
+
+.fc-timegrid-slot {
+  height: 56px !important;
+}
+
+.fc-timegrid-slot-label {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.fc-col-header-cell {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.fc-timegrid-event {
+  border-radius: 12px;
+  border: none;
+  padding: 6px;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.15s ease-out;
+}
+@media print {
+
+  body * {
+    visibility: hidden;
+  }
+
+  #print-area, #print-area * {
+    visibility: visible;
+  }
+
+  #print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
+.fc .fc-timegrid-slot {
+  height: 55px !important;
+}
+
+.fc .fc-timegrid-slot-label {
+  font-size: 12px;
+  color: #9ca3af;
+}
+.fc-theme-standard td,
+.fc-theme-standard th {
+  border-color: #f3f4f6 !important;
+}
+
+.fc .fc-timegrid-col {
+  border-right: 1px solid #f3f4f6;
+}
